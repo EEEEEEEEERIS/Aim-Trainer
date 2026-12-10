@@ -130,4 +130,22 @@ code {
     background-color: darkred;
     position: absolute;
     cursor: pointer;
+    display: grid;
+    place-items: center;
+}
+
+.Target_Ring {
+    background: #fff;
+    width: 62%;
+    height: 62%;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+}
+
+.Target_Center {
+    width: 42%;
+    height: 42%;
+    border-radius: 50%;
+    background: #0b0f17;
 }
