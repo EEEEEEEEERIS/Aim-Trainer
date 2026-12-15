@@ -149,3 +149,17 @@ code {
     border-radius: 50%;
     background: #0b0f17;
 }
+
+p {
+    color: aliceblue;
+}
+
+.info{
+    display:flex;
+    gap:20px;
+}
+
+.InfoBar{
+    width:100%;
+    background-color:brown;
+}
