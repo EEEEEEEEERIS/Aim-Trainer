@@ -159,7 +159,9 @@ p {
     gap:20px;
 }
 
-.InfoBar{
-    width:100%;
-    background-color:brown;
+.InfoBar {
+    width: 800px;
+    background-color: brown;
+    border: groove;
+    border-color: black;
 }
