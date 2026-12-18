@@ -165,3 +165,20 @@ p {
     border: groove;
     border-color: black;
 }
+
+@media (max-width: 850px) {
+    .playing-field {
+        width: 100vw;
+        height: 70vh;
+    }
+
+    .InfoBar {
+        flex-direction: column;
+        font-size: 14px;
+    }
+
+    .target {
+        width: 70px;
+        height: 70px;
+    }
+}
